@@ -1,5 +1,6 @@
-/tests/acceptance/   @ck2studio/spec-owners
-/openspec/           @ck2studio/spec-owners
-/AGENTS.md           @ck2studio/spec-owners
-/scripts/gate.sh     @ck2studio/spec-owners
-/.github/            @ck2studio/spec-owners
+/tests/acceptance/        @ck2studio/spec-owners
+/specs/                   @ck2studio/spec-owners
+/.specify/memory/         @ck2studio/spec-owners
+/AGENTS.md                @ck2studio/spec-owners
+/scripts/gate.sh          @ck2studio/spec-owners
+/.github/                 @ck2studio/spec-owners
